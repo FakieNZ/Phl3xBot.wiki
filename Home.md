@@ -1,1 +1,1 @@
-Welcome to the Phl3xBot wiki!
+# Welcome to the Phl3xBot wiki!
