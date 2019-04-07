@@ -1,4 +1,5 @@
 # User Commands: (!Command)
+
 * 1bitty
 * bappo
 * beast
@@ -39,8 +40,19 @@
 * sql
 * squeeky
 * steam
+* twitter
 * venmo
 * youtube
+
+## Hard-coded Commands
+* bot
+* phl3xbot
+* bestfollower
+* game
+* title
+* uptime
+* song
+
 
 # Mod Commands: (#Command)
 | Command   | Description              | Syntax                             |
