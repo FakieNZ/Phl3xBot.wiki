@@ -7,3 +7,4 @@
 * Pink Rarity – 3.2%
 * Red Rarity – 0.64%
 * Yellow Rarity – 0.26%
+* One in Ten items will be Stattrak
