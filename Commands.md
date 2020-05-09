@@ -104,4 +104,4 @@
 | `#addcom` | Add a chat command       | `#addcom command command_message`  |
 | `#delcom` | Delete a chat command    | `#delcom command`                  |
 | `#clear`  | Clear chat               | `#clear`                           |
-| `#caster` | Shoutout another streamer| `#caster streamer`                 |
+| `#shoutout` | Shoutout another streamer| `#shoutout streamer`                 |
